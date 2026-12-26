@@ -42,6 +42,7 @@ python3 scripts/catalog.py 自动化 决策
 python3 scripts/catalog.py -c law 欧盟
 python3 scripts/catalog.py -c case 许可 --json
 python3 scripts/catalog.py -c event 河北 --json
+python3 scripts/catalog.py -c event CN-ZJ-HZ
 python3 scripts/catalog.py --check
 ```
 

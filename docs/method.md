@@ -9,7 +9,7 @@
 | 检索参数 | 对应文件与关键字段 | 证据边界 |
 | --- | --- | --- |
 | `law` | [规范及相关资料](../data/instruments.csv)的 `kind`、`issuer`、`locator`、`status` 和 `date` | 日期随状态解释。空值表示具体日待核。判例、技术标准与行政政策各有不同用途。 |
-| `event` | [时间线](../data/events.json)的 `event_type`、`date`、`note` | 以事件发生时点为准。CN指内地全国层面，CN后附区划代码指地方，HK指香港。网页发布日期和会议日可能不同。 |
+| `event` | [时间线](../data/events.json)的 `event_type`、`date`、`note` | 以事件发生时点为准。CN指内地全国层面，地方记录在CN后附省级简称代码，市级再附城市代码，如杭州为 `CN-ZJ-HZ`。这些代码仅用于本项目检索。HK指香港。网页发布日期和会议日可能不同。 |
 | `work` | [学术资料](../data/scholarship.json)的 `source_type`、`status` 和 `note` | 区分建议稿版本、学说、评论与倡议。网页未核清时 `url` 为 `null`。发布消息只能证明发布及明确披露的内容。 |
 | `case` | [研究情境](../data/scenarios.json)的 `actor`、`authorization`、`action`、`effect`、`exception_or_remedy` | 结合法律依据和限制栏使用。检验假设须另查行业法、决定书、记录、实际流程和异议处理。 |
 | `log` | [历史检索](../data/retrieval-2026-12-21.json)的 `access`、`scope`、`limit` | 以2026年12月21日为截点。`url` 为原检索入口，部分记录补列 `alternate_url`。不同载体可能源于同一份材料。 |
