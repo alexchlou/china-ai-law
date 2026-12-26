@@ -1,0 +1,206 @@
+[
+  {
+    "id": "cn-20170708-plan",
+    "date": "2017-07-08",
+    "jurisdiction": "CN",
+    "title": "《新一代人工智能发展规划》",
+    "event_type": "政策文件落款",
+    "status": "发展规划",
+    "url": "https://app.www.gov.cn/govdata/gov/201707/20/408540/article.html",
+    "note": "国务院国发〔2017〕35号于7月20日公开。第二部分、第五部分提出法律伦理框架和责任研究，未据此确定具体法案。"
+  },
+  {
+    "id": "cn-20230531-plan",
+    "date": "2023-05-31",
+    "jurisdiction": "CN",
+    "title": "国务院2023年度立法工作计划",
+    "event_type": "计划印发",
+    "status": "预备提请",
+    "url": "https://www.mee.gov.cn/zcwj/gwywj/202306/t20230607_1033044.shtml",
+    "note": "科教兴国战略部分点名人工智能法草案。列入预备清单本身不能证明国务院已提请审议。"
+  },
+  {
+    "id": "cn-20230907-legislative-program",
+    "date": "2023-09-07",
+    "jurisdiction": "CN",
+    "title": "十四届全国人大常委会立法规划",
+    "event_type": "规划公开",
+    "status": "视需要安排审议",
+    "url": "https://www.xinhuanet.com/politics/2023-09/07/c_1129851114.htm",
+    "note": "新华社受权发布的规划提及人工智能健康发展领域，未就该法案确定具体审议时间。"
+  },
+  {
+    "id": "cn-20240506-plan",
+    "date": "2024-05-06",
+    "jurisdiction": "CN",
+    "title": "国务院2024年度立法工作计划",
+    "event_type": "计划印发",
+    "status": "预备提请",
+    "url": "https://www.miit.gov.cn/xwdt/szyw/art/2024/art_67b2ab4777bf4dd595ccffed964b6e5e.html",
+    "note": "科教兴国、文化强国战略部分再次列明人工智能法草案。不能由同名推定两年版本一致。"
+  },
+  {
+    "id": "cn-20250504-plan",
+    "date": "2025-05-04",
+    "jurisdiction": "CN",
+    "title": "国务院2025年度立法工作计划",
+    "event_type": "计划印发",
+    "status": "推进领域立法",
+    "url": "https://www.mee.gov.cn/zcwj/gwywj/202505/t20250516_1119545.shtml",
+    "note": "公开文本使用推进人工智能健康发展立法工作的表述。措辞变化本身不足以证明专项法案搁置。"
+  },
+  {
+    "id": "cn-20250812-ndrc-reply",
+    "date": "2025-08-12",
+    "jurisdiction": "CN",
+    "title": "国家发展改革委对十四届全国人大三次会议第4556号建议的答复",
+    "event_type": "代表建议答复落款",
+    "status": "研究方向披露",
+    "url": "https://www.ndrc.gov.cn/xxgk/jianyitianfuwen/qgrddbjyfwgk/202511/t20251120_1401789_ext.html",
+    "note": "答复称当时立法路径、框架及重大制度尚未形成统一共识，并介绍跨部门研究。答复日期与网页发布日须区分。"
+  },
+  {
+    "id": "cn-20251227-committee-report",
+    "date": "2025-12-27",
+    "jurisdiction": "CN",
+    "title": "全国人大教科文卫委关于代表议案审议结果的报告",
+    "event_type": "审议结果报告通过",
+    "status": "报告获通过",
+    "url": "https://www.ynrd.gov.cn/html/2026/szyw2025_0108/4044002.html?show=2025new",
+    "note": "第十四届全国人大常委会第十九次会议通过的是报告。附件第5项涉及五件相关代表议案及法律文本框架起草情况，不能据此认定法律案已获通过。",
+    "additional_urls": [
+      "https://www.ynrd.gov.cn/uploadfile/s40/2026/0108/20260108033519764.pdf"
+    ]
+  },
+  {
+    "id": "cn-20260420-npcsc-plan",
+    "date": "2026-04-20",
+    "jurisdiction": "CN",
+    "title": "全国人大常委会2026年度立法工作计划",
+    "event_type": "计划修改",
+    "status": "预备审议",
+    "url": "https://sww.sh.gov.cn/swfz-flfg/20260520/ce59c01bfa0c452fbc229db2eae0c34b.html",
+    "note": "第三部分将人工智能健康发展相关项目列为调研起草后视情安排审议的事项。官方转载日期晚于计划修改日。"
+  },
+  {
+    "id": "cn-20260508-plan",
+    "date": "2026-05-08",
+    "jurisdiction": "CN",
+    "title": "国务院2026年度立法工作计划",
+    "event_type": "计划印发",
+    "status": "推进综合性立法",
+    "url": "https://www.mee.gov.cn/zcwj/gwywj/202605/t20260514_1152263.shtml",
+    "note": "提出加快综合性立法，并推进数据、算力、算法、产权及重点应用场景等立法。尚不能据此确定法案条文。"
+  },
+  {
+    "id": "cn-20261103-ndrc-briefing",
+    "date": "2026-11-03",
+    "jurisdiction": "CN",
+    "title": "国家发展改革委就人工智能治理答记者问",
+    "event_type": "政策说明",
+    "status": "公开阐释",
+    "url": "https://www.ndrc.gov.cn/xwdt/wszb/swwfbhpyzdxdn/wzsl/202611/t20261103_1408519.html",
+    "note": "发言分别讨论基础性综合性立法、共性要素与重点应用场景。发布会发言不具备正式起草说明的证据功能。"
+  },
+  {
+    "id": "cn-20261120-spc",
+    "date": "2026-11-20",
+    "jurisdiction": "CN",
+    "title": "最高人民法院通报人工智能辅助审判意见起草和座谈情况",
+    "event_type": "司法机关消息发布",
+    "status": "起草和听取意见",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/518131.html",
+    "note": "11月20日是报道日期。报道提到部分法院试点及两场座谈，未据此确定座谈日期或认定正式意见已公布。"
+  },
+  {
+    "id": "cn-20261208-nda-feedback",
+    "date": "2026-12-08",
+    "jurisdiction": "CN",
+    "title": "国家数据局综合司通告数据规则与人工智能创新发展意见征集情况",
+    "event_type": "征求意见反馈",
+    "status": "征集结束",
+    "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+    "note": "公开征求意见期间为11月26日至12月6日，收集564条意见。数量单位为意见条数，不能据此推断参与人数或采纳数量。"
+  },
+  {
+    "id": "cn-gz-20261209-promulgation",
+    "date": "2026-12-09",
+    "jurisdiction": "CN-GD-GZ",
+    "title": "《广州市人工智能发展促进条例》",
+    "event_type": "地方性法规公布",
+    "status": "公布时尚未施行",
+    "url": "https://www.rd.gz.cn/zyfb/cwhgg/content/post_271551.html",
+    "note": "广州市人大常委会10月23日通过，广东省人大常委会11月27日批准。第88号公告于12月9日公布，规定2027年1月1日起施行。第18条执法观察期有适用限制。",
+    "additional_urls": [
+      "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11167771.html"
+    ]
+  },
+  {
+    "id": "cn-20261221-npcsc-proposal",
+    "date": "2026-12-21",
+    "jurisdiction": "CN",
+    "title": "第七十七次委员长会议建议审议国务院关于提请审议人工智能法草案的议案",
+    "event_type": "委员长会议建议",
+    "status": "建议议程",
+    "url": "https://www.news.cn/20261221/e92d5fde17a44f30a1306637f8f5315b/c.html",
+    "note": "新华社当日电文前两段载明，会议决定十四届全国人大常委会第二十六次会议于12月28日至31日召开，并建议审议相关议案。该消息仅支持会议安排及建议，正式议程和实际审议须分别查证。"
+  },
+  {
+    "id": "hk-20261221-pdpo",
+    "date": "2026-12-21",
+    "jurisdiction": "HK",
+    "title": "香港特区政府向立法会政制事务委员会介绍《个人资料（私隐）条例》修订建议",
+    "event_type": "政府发言",
+    "status": "修订建议",
+    "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
+    "note": "政府发言将规管自动化决策列为六项主要建议之一。尚不能据此断言新增的解释义务或人工复核权已经生效。"
+  },
+  {
+    "id": "cn-20261223-mof",
+    "date": "2026-12-23",
+    "jurisdiction": "CN",
+    "title": "财政部《关于加快推进会计数智化工作的指导意见》",
+    "event_type": "部门政策发布",
+    "status": "政策指导",
+    "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm",
+    "note": "财会〔2026〕19号落款12月14日。第13、18、20至23项涉及权限、留痕、风险分级及监管中的智能识别。文件不足以证明行政处分已交由算法自动决定。"
+  },
+  {
+    "id": "cn-hz-20261223-deliberation",
+    "date": "2026-12-23",
+    "jurisdiction": "CN-ZJ-HZ",
+    "title": "《杭州市人工智能产业发展促进条例（草案）》修改稿",
+    "event_type": "地方草案二次审议",
+    "status": "审议过程可核",
+    "url": "https://z.hangzhou.com.cn/2026/rddsssvchy/content/content_9441683.html",
+    "note": "杭州网会议专题所载法制委员会报告与12月25日《杭州日报》报道相互印证。产业界定和就业保障是修改议题。两审完整文本尚未取得，无法作逐条版本对照。",
+    "additional_urls": [
+      "https://hznews.hangzhou.com.cn/chengshi/content/2026-12/25/content_9442684.htm",
+      "https://z.hangzhou.com.cn/2026/rddsssvchy/content/content_9440603.html"
+    ]
+  },
+  {
+    "id": "hk-20261223-working-group",
+    "date": "2026-12-23",
+    "jurisdiction": "HK",
+    "title": "香港AI法律及治理跨部门工作组会议及儿童使用社交媒体专责小组首次会议",
+    "event_type": "行政协调",
+    "status": "会议已举行",
+    "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300223.htm",
+    "note": "香港律政司说明工作组更名及专责小组检视未成年人与AI互动风险的任务。研究中的应对措施仍有待决定。"
+  },
+  {
+    "id": "cn-he-20261224-consultation",
+    "date": "2026-12-24",
+    "jurisdiction": "CN-HE",
+    "title": "《河北省数据条例（草案）》",
+    "event_type": "地方草案公开征求意见",
+    "status": "征求意见稿",
+    "url": "https://www.hbrd.gov.cn/system/2026/12/24/102259499.shtml",
+    "note": "九章66条。第28至29条涉及公共数据授权运营，第40至41条涉及人工智能发展及监管探索，第66条留空施行日期。12月26日核阅原页时显示2027年1月25日前反馈，同页检索索引显示1月8日前。两者存在差异，未核实正式延期或改动时间。",
+    "additional_urls": [
+      "https://www.hbrd.gov.cn/lfgz/fgcazqyj/index.shtml",
+      "https://www.hbrd.gov.cn/system/2026/11/25/102247014.shtml"
+    ]
+  }
+]

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500" role="img"><title>China’s AI legal architecture — one-page map</title><desc>Selected mainland legal sources, as of 22 December 2026. Copyright Alexander C. H. Lou.</desc><defs><style>text{font-family:Liberation Sans,Arial,sans-serif}</style><marker id="a" markerWidth="13" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L13 5L0 10Z" fill="#517080"/></marker></defs>
+<rect x="0" y="0" width="2000" height="2500" rx="0" fill="#F5F7F8"/>
+<rect x="0" y="0" width="2000" height="150" rx="0" fill="#142F42"/>
+<rect x="0" y="0" width="14" height="150" rx="0" fill="#58B4AA"/>
+<text x="60" y="38" font-size="24" font-weight="700" fill="#A6DAD0" text-anchor="start">MAINLAND CHINA  /  SELECTED LEGAL SOURCES</text>
+<text x="1940" y="38" font-size="23" font-weight="400" fill="#DCE7ED" text-anchor="end">© 2026 Alexander C. H. Lou. All rights reserved.</text>
+<text x="60" y="103" font-size="65" font-weight="700" fill="#FFFFFF" text-anchor="start">China’s AI legal architecture</text>
+<text x="60" y="135" font-size="28" font-weight="400" fill="#DCE7ED" text-anchor="start">Hierarchy of legal force · scopes of regulation · public authority and remedies</text>
+<rect x="60" y="168" width="1880" height="100" rx="12" fill="#FFF0D8" stroke="#BF8B45" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="82" y="199" font-size="26" font-weight="700" fill="#805016" text-anchor="start">NATIONAL AI BILL  |  PROPOSED AGENDA ONLY  |  NOT IN FORCE</text>
+<text x="82" y="234" font-size="26" font-weight="400" fill="#805016" text-anchor="start">21 Dec: Chairpersons’ Council suggested consideration at the 28–31 Dec NPCSC meeting. Full official draft and corresponding explanation not verified.</text>
+<text x="60" y="306" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">LEGAL HIERARCHY  ·  FORMAL FORCE</text>
+<text x="1940" y="306" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Arrows indicate superior legal force, not universal authorization</text>
+<rect x="60" y="324" width="1880" height="93" rx="12" fill="#206D63"/>
+<text x="82" y="356" font-size="35" font-weight="700" fill="#FFFFFF" text-anchor="start">PRC Constitution</text>
+<text x="1918" y="354" font-size="24" font-weight="400" fill="#DFF0EB" text-anchor="end">Constitution: Preamble &amp; Art. 5  |  Legislation Law (LL): Art. 98</text>
+<text x="82" y="392" font-size="28" font-weight="400" fill="#FFFFFF" text-anchor="start">Citizens’ equality (33), dignity (38), correspondence freedom and secrecy (40), criticism/complaints (41); rule of law (5).</text>
+<path d="M1000 417V430" fill="none" stroke="#517080" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="60" y="433" width="1880" height="189" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="433" width="7" height="189" rx="3" fill="#77A4B7"/>
+<text x="82" y="468" font-size="34" font-weight="700" fill="#18384C" text-anchor="start">National statutes</text>
+<text x="1918" y="465" font-size="24" font-weight="400" fill="#517080" text-anchor="end">National People’s Congress / Standing Committee · LL Arts. 10–13, 99</text>
+<text x="82" y="509" font-size="27" font-weight="700" fill="#206D63" text-anchor="start">Data, privacy and security</text>
+<text x="82" y="540" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">PIPL 24, 33–37, 55–56 · automated PI decisions and</text>
+<text x="82" y="568" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">state organs; Data Security Law 21, 27, 29–30;</text>
+<text x="82" y="596" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Cybersecurity Law 20 (amended, eff. 1 Jan 2026).</text>
+<line x1="689" y1="483" x2="689" y2="605" stroke="#C8D8DE" stroke-width="2"/>
+<text x="701" y="509" font-size="27" font-weight="700" fill="#206D63" text-anchor="start">Civil rights and markets</text>
+<text x="701" y="540" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Civil Code 1019, 1023, 1032–39, 1165; Copyright Law</text>
+<text x="701" y="568" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">10, 24; Anti-Unfair Competition Law 13 (2025); S&amp;T</text>
+<text x="701" y="596" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Progress Law 103.</text>
+<line x1="1308" y1="483" x2="1308" y2="605" stroke="#C8D8DE" stroke-width="2"/>
+<text x="1320" y="509" font-size="27" font-weight="700" fill="#206D63" text-anchor="start">Public-law framework</text>
+<text x="1320" y="540" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Administrative Licensing 14–17; Penalty 13–17,</text>
+<text x="1320" y="568" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">40–45; Reconsideration 11–13; Litigation 2, 6, 53,</text>
+<text x="1320" y="596" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">63–64.</text>
+<path d="M1000 622V635" fill="none" stroke="#517080" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="60" y="638" width="1880" height="149" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="638" width="7" height="149" rx="3" fill="#77A4B7"/>
+<text x="82" y="670" font-size="34" font-weight="700" fill="#18384C" text-anchor="start">Administrative regulations</text>
+<text x="1918" y="667" font-size="24" font-weight="400" fill="#517080" text-anchor="end">State Council · LL Arts. 72, 99</text>
+<text x="82" y="716" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">Order 766 · 1 Jan 2024</text>
+<text x="82" y="746" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Online protection of minors</text>
+<line x1="532" y1="689" x2="532" y2="775" stroke="#C8D8DE" stroke-width="2"/>
+<text x="544" y="716" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">Order 790 · 1 Jan 2025</text>
+<text x="544" y="746" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Network data: Arts. 15–19</text>
+<line x1="994" y1="689" x2="994" y2="775" stroke="#C8D8DE" stroke-width="2"/>
+<text x="1006" y="716" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">Order 799 · 1 Apr 2025</text>
+<text x="1006" y="746" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Public-security video: Arts. 13–17, 20,</text>
+<text x="1006" y="774" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">22</text>
+<line x1="1456" y1="689" x2="1456" y2="775" stroke="#C8D8DE" stroke-width="2"/>
+<text x="1468" y="716" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">Order 809 · 1 Aug 2025</text>
+<text x="1468" y="746" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Government data sharing; Art. 33</text>
+<text x="1468" y="774" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">encourages AI</text>
+<path d="M1000 787V806H850V917" fill="none" stroke="#517080" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1000 806H1491V817" fill="none" stroke="#517080" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1050" y="820" width="890" height="90" rx="12" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<text x="1070" y="853" font-size="31" font-weight="700" fill="#18384C" text-anchor="start">Local regulations</text>
+<text x="1920" y="851" font-size="23" font-weight="400" fill="#517080" text-anchor="end">LL Arts. 80–82, 100</text>
+<text x="1070" y="887" font-size="25" font-weight="400" fill="#18384C" text-anchor="start">Local people’s congresses and standing committees</text>
+<text x="83" y="858" font-size="24" font-weight="700" fill="#517080" text-anchor="start">NATIONAL IMPLEMENTATION</text>
+<text x="83" y="889" font-size="24" font-weight="400" fill="#18384C" text-anchor="start">Rules under laws and State Council instruments (LL 91)</text>
+<path d="M1491 910V922" fill="none" stroke="#517080" stroke-width="4" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="60" y="925" width="960" height="96" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="925" width="7" height="96" rx="3" fill="#77A4B7"/>
+<text x="82" y="959" font-size="31" font-weight="700" fill="#18384C" text-anchor="start">Departmental rules</text>
+<text x="998" y="957" font-size="23" font-weight="400" fill="#517080" text-anchor="end">LL Arts. 91–92</text>
+<text x="82" y="994" font-size="25" font-weight="400" fill="#18384C" text-anchor="start">CAC and competent ministries / agencies; scope-specific rules below.</text>
+<rect x="1050" y="925" width="890" height="96" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1050" y="925" width="7" height="96" rx="3" fill="#77A4B7"/>
+<text x="1070" y="959" font-size="31" font-weight="700" fill="#18384C" text-anchor="start">Local government rules</text>
+<text x="1920" y="957" font-size="23" font-weight="400" fill="#517080" text-anchor="end">LL Art. 93</text>
+<text x="1070" y="994" font-size="25" font-weight="400" fill="#18384C" text-anchor="start">Competent local governments; e.g., Chengdu (text gap).</text>
+<rect x="60" y="1035" width="1880" height="71" rx="9" fill="#DCECE8"/>
+<text x="82" y="1062" font-size="24" font-weight="700" fill="#206D63" text-anchor="start">EQUAL FORCE WITHIN COMPETENCE (LL 102)</text>
+<text x="82" y="1092" font-size="25" font-weight="400" fill="#18384C" text-anchor="start">Departmental and local government rules; local regulations prevail over same/lower-level local government rules. Local regulations vs. departmental rules: LL 106.</text>
+<rect x="60" y="1118" width="1880" height="70" rx="9" fill="#FFF0D8" stroke="#D4B27A" stroke-width="1.7"/>
+<text x="82" y="1146" font-size="24" font-weight="700" fill="#805016" text-anchor="start">SPECIAL FORMS</text>
+<text x="82" y="1176" font-size="25" font-weight="400" fill="#805016" text-anchor="start">Authorized SEZ, Pudong and Hainan FTP legislation; autonomous/separate regulations. LL 101: lawful SEZ/autonomous adaptations apply territorially.</text>
+<text x="60" y="1223" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">AI-SPECIFIC DEPARTMENTAL RULES</text>
+<text x="990" y="1223" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Separate regulatory triggers</text>
+<text x="1010" y="1223" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">CROSS-CUTTING DATA RULES</text>
+<text x="1940" y="1223" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Applicable activities and pathways</text>
+<rect x="60" y="1241" width="930" height="101" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="1241" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="80" y="1271" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Algorithmic recommendation</text>
+<text x="970" y="1271" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 9 · 1 Mar 2022</text>
+<text x="80" y="1300" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Internet information services; notice, choice/opt-out (16–17); conditional</text>
+<text x="80" y="1328" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">filing/assessment (24, 27).</text>
+<rect x="1010" y="1241" width="930" height="101" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1010" y="1241" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="1030" y="1271" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Data export security assessment</text>
+<text x="1920" y="1271" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 11 · 1 Sep 2022</text>
+<text x="1030" y="1300" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Covered export assessment; thresholds must be read with Order 16.</text>
+<rect x="60" y="1347" width="930" height="101" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="1347" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="80" y="1377" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Deep synthesis</text>
+<text x="970" y="1377" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 12 · 10 Jan 2023</text>
+<text x="80" y="1406" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Internet information services; data and labels (14–17); filing/assessment subject to</text>
+<text x="80" y="1434" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">triggers (19–20).</text>
+<rect x="1010" y="1347" width="930" height="101" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1010" y="1347" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="1030" y="1377" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">PI export standard contract</text>
+<text x="1920" y="1377" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 13 · 1 Jun 2023</text>
+<text x="1030" y="1406" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">PIA and filing within 10 working days of contract effectiveness (6–7).</text>
+<rect x="60" y="1453" width="930" height="101" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="1453" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="80" y="1483" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Generative AI (interim)</text>
+<text x="970" y="1483" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 15 · 15 Aug 2023</text>
+<text x="80" y="1512" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Public-facing domestic services (2); lawful training (7); conditional filing/assessment</text>
+<text x="80" y="1540" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">(17); licensing if legally required (23).</text>
+<rect x="1010" y="1453" width="930" height="101" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1010" y="1453" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="1030" y="1483" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Cross-border data flow</text>
+<text x="1920" y="1483" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 16 · 22 Mar 2024</text>
+<text x="1030" y="1512" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Recalibrated thresholds and exemptions; important data, PI and sensitive PI.</text>
+<rect x="60" y="1559" width="930" height="101" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="1559" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="80" y="1589" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Facial recognition</text>
+<text x="970" y="1589" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 19 · 1 Jun 2025</text>
+<text x="80" y="1618" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">R&amp;D/training excluded here (2); necessity/alternatives and PIA (4, 9–10); stored face</text>
+<text x="80" y="1646" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">data ≥100k people: file within 30 working days (15).</text>
+<rect x="1010" y="1559" width="930" height="101" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1010" y="1559" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="1030" y="1589" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">PI compliance audit</text>
+<text x="1920" y="1589" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 18 · 1 May 2025</text>
+<text x="1030" y="1618" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">&gt;10m persons: at least biennial audit (4); state organs/authorized public-affairs bodies</text>
+<text x="1030" y="1646" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">outside this measure (19), not PIPL.</text>
+<rect x="60" y="1665" width="930" height="101" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="1665" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="80" y="1695" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Humanlike interaction (interim)</text>
+<text x="970" y="1695" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 21 · 15 Jul 2026</text>
+<text x="80" y="1724" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Sustained emotional interaction with domestic public; minors/disclosure/exit (14,</text>
+<text x="80" y="1752" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">18–19); assessments (22), filing/annual verification (26–27).</text>
+<rect x="1010" y="1665" width="930" height="101" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1010" y="1665" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="1030" y="1695" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">PI export certification</text>
+<text x="1920" y="1695" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 20 · 1 Jan 2026</text>
+<text x="1030" y="1724" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Separate route under PIPL 38(1)(2); cannot replace mandatory security assessment.</text>
+<rect x="60" y="1771" width="930" height="101" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="1771" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="80" y="1801" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Meteorological AI services</text>
+<text x="970" y="1801" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Order 45 · 1 Jun 2025</text>
+<text x="80" y="1830" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Art. 15: covered institutions file provincially; additional algorithm filing/assessment</text>
+<text x="80" y="1858" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">triggers.</text>
+<rect x="1010" y="1771" width="930" height="101" rx="14" fill="#E7F0F2" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1010" y="1771" width="7" height="101" rx="3" fill="#77A4B7"/>
+<text x="1030" y="1801" font-size="26" font-weight="700" fill="#18384C" text-anchor="start">Transfer decision</text>
+<text x="1920" y="1801" font-size="21" font-weight="400" fill="#517080" text-anchor="end">PIPL · DSL · Order 16</text>
+<text x="1030" y="1830" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">Identify data and transfer → check exemptions → choose required assessment,</text>
+<text x="1030" y="1858" font-size="23" font-weight="400" fill="#18384C" text-anchor="start">standard contract or certification.</text>
+<text x="60" y="1902" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">TERRITORIAL LEGISLATION</text>
+<text x="990" y="1902" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Examples and status</text>
+<text x="1010" y="1902" font-size="25" font-weight="700" fill="#206D63" text-anchor="start">COMPLEMENTARY INSTRUMENTS</text>
+<text x="1940" y="1902" font-size="21" font-weight="400" fill="#517080" text-anchor="end">Outside the ordinary legislative ladder</text>
+<rect x="60" y="1920" width="930" height="345" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="60" y="1920" width="7" height="345" rx="3" fill="#77A4B7"/>
+<rect x="1010" y="1920" width="930" height="345" rx="14" fill="#FFFFFF" stroke="#C8D8DE" stroke-width="1.7"/>
+<rect x="1010" y="1920" width="7" height="345" rx="3" fill="#77A4B7"/>
+<text x="79" y="1948" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">Shanghai · 1 Oct 2022</text>
+<text x="79" y="1972" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Local regulation: risk governance, nondiscrimination (65, 69–70).</text>
+<text x="79" y="1997" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">Shenzhen SEZ · 1 Nov 2022</text>
+<text x="79" y="2021" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Authorized special form: risk, explanation, ethics (66, 71–72).</text>
+<text x="79" y="2046" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">Beijing · 1 Apr 2025</text>
+<text x="79" y="2070" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Local autonomous-driving regulation (24–27, 39).</text>
+<text x="79" y="2095" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">Suzhou · 1 Dec 2026</text>
+<text x="79" y="2119" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Local regulation: alternatives, tiered oversight, explanation (54–55, 58).</text>
+<text x="79" y="2144" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">Chengdu · 1 Sep 2026*</text>
+<text x="79" y="2168" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Municipal government rule; signed full text not located.</text>
+<text x="79" y="2193" font-size="23" font-weight="700" fill="#805016" text-anchor="start">Nanjing &amp; Jiangsu</text>
+<text x="79" y="2217" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Nanjing: adopted/approved; effective 1 Apr 2027. Jiangsu: draft, consultation until 4 Jan 2027.</text>
+<text x="1029" y="1948" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">SPC judicial instruments</text>
+<text x="1029" y="1972" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Formal facial-recognition interpretation (2021) ≠ AI-disputes Opinions (2026).</text>
+<text x="1029" y="1997" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">AI-generated content labels</text>
+<text x="1029" y="2021" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Normative notice No. 2 + mandatory GB 45438-2025 (1 Sep 2025).</text>
+<text x="1029" y="2046" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">AI ethics review (trial)</text>
+<text x="1029" y="2070" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">Normative document No. 75; published 2 Apr 2026.</text>
+<text x="1029" y="2095" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">AI agents and AI+ policy</text>
+<text x="1029" y="2119" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">2026 agent Opinions; State Council AI+ Opinion (2025). Policy is not an independent</text>
+<text x="1029" y="2142" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">authorization.</text>
+<text x="1029" y="2167" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">Technical standards</text>
+<text x="1029" y="2191" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">GB 45438 mandatory vs. GB/T 45674 recommended; Standardization Law 2, 25, 27.</text>
+<text x="1029" y="2216" font-size="23" font-weight="700" fill="#206D63" text-anchor="start">Filing infrastructure</text>
+<text x="1029" y="2240" font-size="21" font-weight="400" fill="#18384C" text-anchor="start">CAC portal (9 Nov 2026); existing legal triggers remain distinct.</text>
+<rect x="60" y="2272" width="1880" height="145" rx="12" fill="#142F42"/>
+<text x="82" y="2301" font-size="29" font-weight="700" fill="#FFFFFF" text-anchor="start">REGULATING AI ≠ USING AI TO GOVERN</text>
+<line x1="1000" y1="2315" x2="1000" y2="2383" stroke="#56808F" stroke-width="1.5"/>
+<text x="82" y="2332" font-size="24" font-weight="700" fill="#A6DAD0" text-anchor="start">Service compliance</text>
+<text x="82" y="2360" font-size="24" font-weight="400" fill="#FFFFFF" text-anchor="start">Scope → lawful data/IP, assessment, filing, labels; filing ≠ licensing.</text>
+<text x="1020" y="2332" font-size="24" font-weight="700" fill="#A6DAD0" text-anchor="start">Public authority and remedies</text>
+<text x="1020" y="2360" font-size="24" font-weight="400" fill="#FFFFFF" text-anchor="start">PIPL 34: legal powers and procedure; 55: PIA. Art. 24: explain significant</text>
+<text x="1020" y="2387" font-size="24" font-weight="400" fill="#FFFFFF" text-anchor="start">automated PI decisions; refuse if solely automated. Eligible review/litigation.</text>
+<text x="1000" y="2406" font-size="25" font-weight="700" fill="#A6DAD0" text-anchor="middle">Compliance does not itself confer public-law authority.</text>
+<rect x="0" y="2428" width="2000" height="72" rx="0" fill="#142F42"/>
+<text x="60" y="2453" font-size="22" font-weight="700" fill="#A6DAD0" text-anchor="start">AS OF 22 DECEMBER 2026  ·  Selected examples, not an exhaustive inventory. Hong Kong and Macao excluded.</text>
+<text x="60" y="2480" font-size="20" font-weight="400" fill="#DCE7ED" text-anchor="start">Source key: 46 entries in companion audit. PIPL = Personal Information Protection Law; PI = personal information; PIA = PI protection impact assessment. *Signed text unavailable.</text>
+</svg>

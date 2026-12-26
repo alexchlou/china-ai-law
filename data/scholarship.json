@@ -1,0 +1,106 @@
+[
+  {
+    "id": "cass-1-0",
+    "title": "社科院相关课题组《人工智能法示范法1.0（专家建议稿）》",
+    "status": "2023-08-15发布，中文网页全文可读",
+    "source_type": "academic_proposal",
+    "url": "https://m.21jingji.com/article/20230815/herald/232ec88f32dcdf3db371a29fe427f81b.html",
+    "note": "发布报道后附建议稿。比较负面清单、研发者和提供者的义务分配。"
+  },
+  {
+    "id": "cass-1-1",
+    "title": "社科院相关课题组《人工智能示范法1.1（专家建议稿）》",
+    "status": "2023-09-07刊载，中文网页全文可读",
+    "source_type": "academic_proposal",
+    "url": "https://m.21jingji.com/article/20230907/herald/982ae3bb7b82597b4dc1f990ded64ad2.html",
+    "note": "导言说明相对于1.0新增行政救济与提供者备案豁免，调整风险评估记录保存期限及罚款。"
+  },
+  {
+    "id": "cass-2-0",
+    "title": "社科院相关课题组《人工智能示范法2.0（专家建议稿）》",
+    "status": "2024-04-16发布，中文网页全文可读",
+    "source_type": "academic_proposal",
+    "url": "https://m.21jingji.com/article/20240416/herald/4df710ffed0ffe037cdf6c54aa369961.html",
+    "note": "区分负面清单内许可与清单外备案，另讨论开源、训练数据和生成成果。"
+  },
+  {
+    "id": "cass-3-0",
+    "title": "社科院相关课题组《人工智能示范法3.0》",
+    "status": "2025-03-29发布，2025-04-01机构报道，中文全文待校核",
+    "source_type": "academic_proposal",
+    "url": "https://www.cass.cn/keyandongtai/xueshuhuiyi/202504/t20250401_5866165.shtml",
+    "note": "据发布纪实，涉及生成式AI责任安全港、内部举报人和终端用户保障。报道只证明发布及相关说明。"
+  },
+  {
+    "id": "cass-4-0",
+    "title": "社科院相关课题组《人工智能示范法4.0》",
+    "status": "2026-05-31发布，2026-06-02机构报道，中文全文待校核",
+    "source_type": "academic_proposal",
+    "url": "https://www.cass.cn/keyandongtai/xueshuhuiyi/202606/t20260602_6002463.shtml",
+    "note": "据发布纪实，关注智能体管理、使用者义务、劳动者权益与侵权归责。不能据报道确定条号与责任形式。"
+  },
+  {
+    "id": "zhang-2024",
+    "title": "张凌寒等《中华人民共和国人工智能法（学者建议稿）》",
+    "status": "2024-03-16中文来源日期据译本题页，CSET英译本可读，作者中文原件待核",
+    "source_type": "academic_proposal",
+    "url": "https://cset.georgetown.edu/wp-content/uploads/t0592_china_ai_law_draft_EN.pdf",
+    "note": "英译本第10至11页第35条讨论说明、拒绝及人工参与重作决定，第21页第69、70条区分行政和司法辅助。引用仅对应所列英译本。"
+  },
+  {
+    "id": "zju-1-0",
+    "title": "浙江大学《人工智能法专家建议稿》（浙大1.0版）",
+    "status": "2026-09-24发布，2026-10-20机构报道，正文待核",
+    "source_type": "academic_proposal",
+    "url": "https://lifa.zju.edu.cn/2026/1020/c85423a3216850/page.htm",
+    "note": "校方报道第四节称八章九十九条。以系统执行能力、认知成熟度和任务影响的匹配关系讨论义务分配。"
+  },
+  {
+    "id": "zju-2-0",
+    "title": "浙江大学《人工智能法专家建议稿》（浙大2.0版）",
+    "status": "2026-11-07发布，2026-11-23机构报道，正文和条数待核",
+    "source_type": "academic_proposal",
+    "url": "https://lifa.zju.edu.cn/2026/1123/c85423a3230214/page.htm",
+    "note": "发布会记录可定位孙笑侠对适配原理的说明。智能体互操作倡议单列，不能从论坛发言推定逐条改动。"
+  },
+  {
+    "id": "nju-1-0",
+    "title": "南京大学《人工智能基本法（专家建议稿）》1.0",
+    "status": "2026年4月提出，据1.1修订说明转载，完整原稿未核",
+    "source_type": "academic_proposal",
+    "url": "https://www.yeyulingfeng.com/a/1154939.html",
+    "note": "链接是后续修订说明的第三方转载。校方另有早期发布报道，未载版本号，无法据此精确确定首次公开日期。"
+  },
+  {
+    "id": "nju-1-1",
+    "title": "南京大学《人工智能基本法（专家建议稿）》1.1",
+    "status": "2026-10-11发布，2026-10-16法学院报道，完整原稿未核",
+    "source_type": "academic_proposal",
+    "url": "https://law.nju.edu.cn/info/1086/28021.htm",
+    "note": "开幕式发布说明涉及基本法和专门立法分工、地方试验与重大社会影响监测。报道注明部分新场景的责任设计仍待研究。"
+  },
+  {
+    "id": "wang-governance",
+    "title": "王锡锌《人工智能综合性立法的治理法定位》",
+    "status": "可读署名转载，期刊正式页码未校核",
+    "source_type": "doctrine",
+    "url": "https://www.aisixiang.com/data/186687.html",
+    "note": "从目的、法律关系及权力关系讨论共同规则和差异化规则的选择。仅据此归纳作者观点。"
+  },
+  {
+    "id": "wu-zju-2-0",
+    "title": "吴泓《〈人工智能法专家建议稿（浙大2.0版）〉评析》",
+    "status": "题头署期2026-11-09。所读评论的公开原网页未能独立打开，无可核公开正本链接",
+    "source_type": "commentary",
+    "url": null,
+    "note": "关注评价指标的可测性、合规成本、既有制度协调及救济。仅作评论线索，不能据此确认浙大2.0条数或逐字规定。"
+  },
+  {
+    "id": "agent-interoperability",
+    "title": "《智能体授权互操作基础规则倡议》",
+    "status": "2026-11-07会上另行发布，2026-11-23机构报道",
+    "source_type": "initiative",
+    "url": "https://lifa.zju.edu.cn/2026/1123/c85423a3230214/page.htm",
+    "note": "见李汶龙发布倡议段落。与浙大2.0同场发布，独立列项，不计入建议稿版本。"
+  }
+]

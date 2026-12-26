@@ -1,0 +1,120 @@
+[
+  {
+    "actor": "有法定监管职权的机关；AI服务提供者为被监管者",
+    "authorization": "不同措施分别核对设定权限。部门规章须遵守《立法法》第91、92条对制定依据和职权范围的限制",
+    "action": "以通知/规则要求AI模型额外许可，继而因未登记罚款或暂停业务",
+    "effect": "限制经营、财产权益；若备案实质成为准入审批，应按许可审查",
+    "exception_or_remedy": "具体处罚/准入决定可申请复议或依法诉讼；在法定范围附带审查规范性文件；规章走对应备案审查及法院参照规则；处罚设置权限存在有限例外",
+    "legal_basis": "宪法第5条；立法法第11、91、92、98条、第109条第（四）项；行政许可法第14–17条；行政处罚法第9–16条；行政复议法第11、13、23条；行政诉讼法第53、63、64条；2023备案审查决定",
+    "limits": "不将所有备案等同许可；不将所有暂停服务同一性质；不将部门规章的有限设罚权误作无限授权；非真实案例；非草案内容",
+    "source_urls": [
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958942.html",
+      "https://hubca.miit.gov.cn/zwgk/zcwj/flfg/art/2023/art_617433c825534c34a1104d67a6254ba2.html",
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250310_1958918.html",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_3f97055b34d241dbaba5d4a81757901f.html",
+      "https://www.szns.gov.cn/nsnsgafj/gkmlpt/content/12/12563/post_12563099.html?jump=true",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_ba3b20d736d14aeeb1ace665f0f51a21.html",
+      "https://www.xinhuanet.com/politics/20231229/b87577627ce445429cfde04612140b2c/c.html"
+    ],
+    "id": "case-1",
+    "title": "监管AI：准入或处罚（假设）",
+    "status": "研究假设，非真实案件"
+  },
+  {
+    "actor": "有处罚权的行政机关；合格执法人员；供应商提供设备/模型",
+    "authorization": "处罚依据须有效；电子技术监控设备按法律行政法规采用并经法制、技术审核；实施授权须符合法定主体",
+    "action": "模型识别车牌、生成违法记录及处罚建议；机关据以处罚",
+    "effect": "罚款或其他不利影响；误识别可能形成错误不利决定",
+    "exception_or_remedy": "记录需审核，证据真实准确；及时告知、陈述申辩复核；对处罚复议/诉讼；对当场作出的行政处罚决定不服，依法先申请复议；涉及个人信息且自动化决定对个人权益有重大影响时，可要求说明并拒绝仅以自动化方式决定",
+    "legal_basis": "宪法第5、38、41条；行政处罚法第40–47、57、58、62条；个保法第24、34、55、56条；行政复议法第11、23、43、44条；行政诉讼法第33、34、70条",
+    "limits": "第41条仅适用于法定电子技术监控取证；不是任何AI辅助皆适用同一审核模式；须核对具体交通法源和决定程序；非实际案件",
+    "source_urls": [
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958942.html",
+      "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250310_1958918.html",
+      "https://www.szns.gov.cn/nsnsgafj/gkmlpt/content/12/12563/post_12563099.html?jump=true",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_ba3b20d736d14aeeb1ace665f0f51a21.html"
+    ],
+    "id": "case-2",
+    "title": "国家以AI治理：交通/停车电子监控处罚（假设）",
+    "status": "研究假设，非真实案件"
+  },
+  {
+    "actor": "具有法定许可权的机关或合法授权主体；技术商不得因采购获得决定权",
+    "authorization": "核对许可的法定条件与权限。电子政务便利申请并推动机关间共享许可信息。依法需要核实申请材料实质内容的，应指派两名以上工作人员核查",
+    "action": "模型因画像分数或非公开阈值自动拒绝个人经营许可",
+    "effect": "阻止依法进入经营领域；可能涉及平等和劳动权益",
+    "exception_or_remedy": "依法补正、受理。直接关系他人重大利益时告知并听取意见。书面不予许可决定须说明理由并告知复议、诉讼权利。主张不履行法定职责时核查复议前置。处理个人信息的自动化决策另查《个人信息保护法》第24条",
+    "legal_basis": "宪法第5、33、42条；行政许可法第16、22–24、30–34、36、38条；个保法第24、34、55条；行政复议法第11、23条；行政诉讼法第70条",
+    "limits": "不能因电子政务条款推导所有许可全自动合法；并非所有申请须双人核查；企业非个人信息未必适用个保法第24条；非实际案件",
+    "source_urls": [
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958942.html",
+      "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_3f97055b34d241dbaba5d4a81757901f.html",
+      "https://www.szns.gov.cn/nsnsgafj/gkmlpt/content/12/12563/post_12563099.html?jump=true",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_ba3b20d736d14aeeb1ace665f0f51a21.html"
+    ],
+    "id": "case-3",
+    "title": "国家以AI治理：自动化许可拒绝（假设）",
+    "status": "研究假设，非真实案件"
+  },
+  {
+    "actor": "有法定资格认定或给付权的行政机关/依法授权组织；学校性质需个案判断",
+    "authorization": "行业实体法及法定资格标准为给付依据；履职处理个人信息符合第34条及必要性要求",
+    "action": "使用家庭收入、健康、住址等个人信息推断欺诈或资格并自动拒绝",
+    "effect": "物质帮助、教育与平等权益受影响；误报可能妨碍基本服务",
+    "exception_or_remedy": "查询更正、符合个人信息保护法第24条第三款条件时要求说明、拒绝仅由自动化决策作决定；投诉；低保和社会保障给付争议可复议；拒不履职情形依法复议前置，符合条件可诉或主张给付",
+    "legal_basis": "宪法第33、45、46条；个保法第24、28、33–37、45–50、55、56、65条；行政复议法第11条第（十一）、（十二）项、第23条；行政诉讼法第72、73条",
+    "limits": "必须核验具体行业法、给付资格与争议主体；不能直接从宪法条款推出具体资格或给付数额；非实际案件",
+    "source_urls": [
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958942.html",
+      "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "https://www.szns.gov.cn/nsnsgafj/gkmlpt/content/12/12563/post_12563099.html?jump=true",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_ba3b20d736d14aeeb1ace665f0f51a21.html"
+    ],
+    "id": "case-4",
+    "title": "国家以AI治理：低保/公共教育资助筛查（假设）",
+    "status": "研究假设，非真实案件"
+  },
+  {
+    "actor": "具法定调查/行政强制措施权的机关及合格执法人员",
+    "authorization": "风险评分只是工具；个人信息采集须法定权限程序和必要性；行政强制措施权不得委托，依法批准和实施",
+    "action": "AI根据历史行为和数据打分，生成调查优先序；进一步触发扣押查封等措施",
+    "effect": "纯内部优先序可能无独立法律效果；数据处理或强制实施本身可能侵害权益",
+    "exception_or_remedy": "纯过程、无外部效力及无实际影响的行为通常不独立行政可诉；违法信息处理可投诉或请求相关权利；实际强制措施可复议/诉讼；紧急例外须符合法定条件",
+    "legal_basis": "宪法第5、33、37–40条；个保法第13、24、34、35、44–50、55、65、68条；行政强制法第4、5、10、13、16–20条；行政复议法第11条；行政诉讼法第2、12、13条；法释〔2018〕1号第1条",
+    "limits": "第24条仅于个人信息自动化决策适用；实际影响和刑事/监察程序需区别；模型评分不自行授权；非实际案件",
+    "source_urls": [
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958942.html",
+      "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "https://www.samr.gov.cn/fgs/zcfg/art/2023/art_3dacc237ebea4f4083529f4b20141266.html",
+      "https://www.szns.gov.cn/nsnsgafj/gkmlpt/content/12/12563/post_12563099.html?jump=true",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_ba3b20d736d14aeeb1ace665f0f51a21.html",
+      "https://ipc.court.gov.cn/zh-cn/news/view-397.html"
+    ],
+    "id": "case-5",
+    "title": "国家以AI治理：风险画像与强制措施（假设）",
+    "status": "研究假设，非真实案件"
+  },
+  {
+    "actor": "政务机关、受托模型供应商、依法授权的公共事务组织；自然人信息主体",
+    "authorization": "采购不等于行政授权；委托处理须约定与监督；国家机关履职个人信息处理权限、境内存储与必要出境评估",
+    "action": "问答助手处理公民材料、个案申请和任务指令，模型答复或下发指令",
+    "effect": "一般解释问答可能无外部法律效果；实际拒绝、撤销或发放决定须归责法定机关；上传材料的二次使用、数据出境产生独立风险",
+    "exception_or_remedy": "提供人工纠错与救济入口是立法建议；现行个保法权利请求投诉、责令改正；对具体行政行为依部门法复议诉讼；信息公开须处理保密/隐私例外",
+    "legal_basis": "宪法第5、38、41条；个保法第21、24、33–37、50、51、55、56、65、68条；行政处罚法第17–21条；行政许可法第22–24条；行政诉讼法第2、34条；法释〔2018〕1号第1条；政府信息公开条例第13–16条",
+    "limits": "供应商受托人/独立处理者身份需事实鉴别；不把合同委托概括为法定行政权委托；无普遍开源义务；非实际案件",
+    "source_urls": [
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958942.html",
+      "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250310_1958918.html",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2023/art_3f97055b34d241dbaba5d4a81757901f.html",
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_ba3b20d736d14aeeb1ace665f0f51a21.html",
+      "https://ipc.court.gov.cn/zh-cn/news/view-397.html",
+      "https://shca.miit.gov.cn/zwgk/zfxxgkzl/zfxxgkzd/art/2020/art_ad673465e815484a900850b0ad2c6d6b.html"
+    ],
+    "id": "case-6",
+    "title": "国家以AI治理：政务智能助手及外包（假设）",
+    "status": "研究假设，非真实案件"
+  }
+]

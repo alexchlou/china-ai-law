@@ -1,2 +1,52 @@
-# china-ai-law
-中国人工智能立法与公权力研究 | China AI law, legislative history, public authority and remedies. Curated legal sources, academic proposals, a visual guide and an offline search tool.
+<!-- alexchlou/china-ai-law:public-research:v1 -->
+# 中国人工智能立法与公权力研究
+
+**China AI Law | Legislation, public authority and remedies**
+
+Alexander C. H. Lou · 中文研究笔记与开放检索目录 · [English map](figures/china-ai-law-2026-12-22.svg) · [更新记录](CHANGELOG.md)
+
+政府要求企业备案一个模型，和政府用同一个模型拒绝一项申请，分别需要什么法律依据？本项目沿两条线整理材料。一条追踪国家如何监管人工智能，另一条检验国家机关借助人工智能作决定时的职权、证据、程序与救济。
+
+**全国立法进度｜截至2026年12月26日11:27（北京时间）**
+
+[12月21日委员长会议消息](https://www.news.cn/20261221/e92d5fde17a44f30a1306637f8f5315b/c.html)支持的程序节点为**建议审议**。本版尚未核得完整官方草案及对应起草说明。全国草案的逐条分析暂缓。部分官方入口访问不完整，不能据此断言文件从未公开。参见[全国与地方时间线](docs/developments.md)。
+
+## 从研究问题进入
+
+| 想查什么 | 研究笔记 | 可下载的数据 |
+| --- | --- | --- |
+| 法律、行政法规、地方立法与部门规章如何衔接？ | [法源与权限](docs/legal-hierarchy.md) | [48条规范及相关资料 · CSV](data/instruments.csv) |
+| 立法计划、建议议程和实际审议各能证明什么？ | [程序进展与地方动态](docs/developments.md) | [19项事件 · JSON](data/events.json) |
+| 电子监控记录能否直接用来罚款？ | [公权力与自动化决定](docs/public-authority.md) | [6个假设场景 · JSON](data/scenarios.json) |
+| 哪些主张来自学术建议稿或评论？ | [学术谱系和反证](docs/scholarship.md) | [13条学术材料与线索 · JSON](data/scholarship.json) |
+| 当时查到了全文、目录还是转载？ | [检索口径与复查方法](docs/method.md) | [2026年12月21日的59条检索记录 · JSON](data/retrieval-2026-12-21.json) |
+
+各表按不同单位建档，存在交叉。48条资料包括内地、香港、澳门与欧盟的规范、草案、判例和指引。建议稿版本线索包括仅见发布纪实的项目。各表数量不能相加作为法律总数。
+
+## 中国内地人工智能法律架构
+
+[![China’s AI legal architecture, as of 22 December 2026](figures/china-ai-law-2026-12-22.svg)](figures/china-ai-law-2026-12-22.svg)
+
+[放大英文矢量图](figures/china-ai-law-2026-12-22.svg) · [核对图中46条出处](docs/figure-sources.md)
+
+该图保留2026年12月22日的版本。位阶依据参见《宪法》第5条与《立法法》第98条。港澳及欧盟材料另作比较。
+
+## 如何检索
+
+在GitHub直接打开CSV或JSON文件即可查阅。也可下载项目，在根目录使用Python 3.9或以上版本离线检索，无需安装第三方包。
+
+```bash
+python3 scripts/catalog.py 自动化 决策
+python3 scripts/catalog.py -c law 欧盟
+python3 scripts/catalog.py -c case 许可 --json
+python3 scripts/catalog.py -c event 河北 --json
+python3 scripts/catalog.py --check
+```
+
+## 更新与引用
+
+每6小时检查一次公开资料。只在核实实质变化、补齐重要证据或纠正错误后更新相关文件。核验时间、资料截点、发布日期与施行日分别记录。引用时请注明文件名、条目ID、版本或提交号，并回查所列官方原文。项目仅供研究，未穷尽全部法源。
+
+**English.** This research archive follows Chinese AI legislation and asks when a public authority may rely on AI to decide an individual case. It distinguishes enacted rules, legislative events, academic proposals and research hypotheticals. The one-page map covers mainland China. The comparative index also includes Hong Kong, Macao and the EU. Check the dated source notes before citing a document.
+
+© 2026 Alexander C. H. Lou. All rights reserved. 署名适用于原创图表与研究整理。所引文件及第三方作品的权利归属不变。
