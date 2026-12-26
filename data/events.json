@@ -93,6 +93,20 @@
     "note": "提出加快综合性立法，并推进数据、算力、算法、产权及重点应用场景等立法。尚不能据此确定法案条文。"
   },
   {
+    "id": "cn-hz-20261027-review",
+    "date": "2026-10-27",
+    "jurisdiction": "CN-HZ",
+    "title": "关于《杭州市人工智能产业发展促进条例（草案）》的审议报告",
+    "event_type": "地方审议报告所署会议日期",
+    "status": "一审材料及修改建议",
+    "url": "https://z.hangzhou.com.cn/2026/rddssychy/content/content_9355081_0.html",
+    "note": "杭州市人大财政经济委员会报告对照表第52条。起草说明列明辅助公共决策主题。人工复核、告知救济与限制系统自主决定见报告建议栏。杭州网专题页面标示10月26日，报告内署10月27日。未核定二审稿是否采纳。",
+    "additional_urls": [
+      "https://z.hangzhou.com.cn/2026/rddssychy/content/content_9355079.html",
+      "https://www.hzrd.gov.cn/col/col1229690503/art/2026/art_ad6d82da25f94bb4b061599db0ef885c.html"
+    ]
+  },
+  {
     "id": "cn-20261103-ndrc-briefing",
     "date": "2026-11-03",
     "jurisdiction": "CN",
@@ -111,6 +125,46 @@
     "status": "起草和听取意见",
     "url": "https://www.court.gov.cn/zixun/xiangqing/518131.html",
     "note": "11月20日是报道日期。报道提到部分法院试点及两场座谈，未据此确定座谈日期或认定正式意见已公布。"
+  },
+  {
+    "id": "cn-ln-20261125-adoption",
+    "date": "2026-11-25",
+    "jurisdiction": "CN-LN",
+    "title": "《辽宁省未成年人保护条例》",
+    "event_type": "地方性法规表决通过",
+    "status": "已通过，尚未到公布的施行日期",
+    "url": "https://www.ln.gov.cn/web/spzb/2026nxwfbh/2026122412330016194/index.shtml",
+    "note": "省十四届人大常委会第二十六次会议表决通过。省政府12月24日发布会介绍2027年2月1日起施行，并在答问中讨论拟人化互动服务。可核目录和会议记录，尚未核得法规附件正本，暂不列条号或义务。",
+    "additional_urls": [
+      "https://www.ln.gov.cn/web/lnszcwjk/",
+      "https://www.shenyang.gov.cn/zwgk/zwdt/szfxx/zydt/202611/t20261126_5123637.html"
+    ]
+  },
+  {
+    "id": "cn-20261126-nda-consultation",
+    "date": "2026-11-26",
+    "jurisdiction": "CN",
+    "title": "《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》",
+    "event_type": "公开征求意见开始",
+    "status": "政策征求意见稿",
+    "url": "https://www.nda.gov.cn/form-files-sjj/2c99e457-8f9edeed-018f-b8a7537c-0243/2c99e457-8f9edeed-018f-b8ad7daf-0256/fileupload_scfj/2026/11/26/ff808081-a1d5596e-01a2-17aa5ba1-0946.pdf?id=ff808081-a1d5596e-01a2-17aa5ba1-0946",
+    "note": "国家数据局征求意见至12月6日。第2页第（四）项讨论合同未约定数据用途的情形，第3至4页第（九）项涉及登记凭证与责任判断，第4页第（十二）项保留安全及权益保护要求。另见12月8日反馈通告。",
+    "additional_urls": [
+      "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html"
+    ]
+  },
+  {
+    "id": "cn-20261202-urban-governance",
+    "date": "2026-12-02",
+    "jurisdiction": "CN",
+    "title": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
+    "event_type": "国家数据局网站发布",
+    "status": "部门联合政策文件",
+    "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_pc.html",
+    "note": "建办〔2026〕71号，11月19日落款。第（五）项涉及受理、要件审查、校核与风险提示，第（十二）项涉及安全审查和风险评估。自动作出行政决定的权限须另查。",
+    "additional_urls": [
+      "https://www.nda.gov.cn/sjj/zwgk/zcfb/list/index_pc_1.html"
+    ]
   },
   {
     "id": "cn-20261208-nda-feedback",
@@ -190,6 +244,19 @@
     "note": "香港律政司说明工作组更名及专责小组检视未成年人与AI互动风险的任务。研究中的应对措施仍有待决定。"
   },
   {
+    "id": "cn-20261223-services",
+    "date": "2026-12-23",
+    "jurisdiction": "CN",
+    "title": "关于开展数据赋能服务业扩能提质行动的通知",
+    "event_type": "国家发展改革委网站发布",
+    "status": "部门联合政策文件",
+    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html",
+    "note": "国家发展改革委、国家数据局，发改数据〔2026〕1801号，12月9日落款。第（四）、（六）、（十四）项分别涉及企业预授信、就业匹配和公共数据授权运营。企业信用画像本身不足以证明对自然人作出自动化决定。",
+    "additional_urls": [
+      "https://www.nda.gov.cn/sjj/swdt/xwfb/1223/20261223214055249701715_pc.html"
+    ]
+  },
+  {
     "id": "cn-he-20261224-consultation",
     "date": "2026-12-24",
     "jurisdiction": "CN-HE",
@@ -201,6 +268,19 @@
     "additional_urls": [
       "https://www.hbrd.gov.cn/lfgz/fgcazqyj/index.shtml",
       "https://www.hbrd.gov.cn/system/2026/11/25/102247014.shtml"
+    ]
+  },
+  {
+    "id": "cn-20261224-private-economy",
+    "date": "2026-12-24",
+    "jurisdiction": "CN",
+    "title": "关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知",
+    "event_type": "国家发展改革委网站发布",
+    "status": "七部门联合政策文件",
+    "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410811.html",
+    "note": "发改民营〔2026〕1730号，11月27日落款。第3项提出以人工智能检测招标文件合规性，第9项涉及执法监督大数据模型。监督模型发现线索与行政机关认定违法分属不同环节。",
+    "additional_urls": [
+      "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261224_1410814.html"
     ]
   }
 ]

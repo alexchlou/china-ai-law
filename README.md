@@ -11,12 +11,14 @@ Alexander C. H. Lou · 中文研究笔记与开放检索目录 · [English map](
 
 [12月21日委员长会议消息](https://www.news.cn/20261221/e92d5fde17a44f30a1306637f8f5315b/c.html)支持的程序节点为**建议审议**。本版尚未核得完整官方草案及对应起草说明。全国草案的逐条分析暂缓。部分官方入口访问不完整，不能据此断言文件从未公开。参见[全国与地方时间线](docs/developments.md)。
 
+12月26日补录六项历史材料，含[杭州一审建议、辽宁表决记录及四份政策材料](docs/developments.md)。其中一份为征求意见稿。全国立法进度的证据截点保持不变。
+
 ## 从研究问题进入
 
 | 想查什么 | 研究笔记 | 可下载的数据 |
 | --- | --- | --- |
 | 法律、行政法规、地方立法与部门规章如何衔接？ | [法源与权限](docs/legal-hierarchy.md) | [48条规范及相关资料 · CSV](data/instruments.csv) |
-| 立法计划、建议议程和实际审议各能证明什么？ | [程序进展与地方动态](docs/developments.md) | [19项事件 · JSON](data/events.json) |
+| 立法计划、建议议程和实际审议各能证明什么？ | [程序进展与地方动态](docs/developments.md) | [25项事件 · JSON](data/events.json) |
 | 电子监控记录能否直接用来罚款？ | [公权力与自动化决定](docs/public-authority.md) | [6个假设场景 · JSON](data/scenarios.json) |
 | 哪些主张来自学术建议稿或评论？ | [学术谱系和反证](docs/scholarship.md) | [13条学术材料与线索 · JSON](data/scholarship.json) |
 | 当时查到了全文、目录还是转载？ | [检索口径与复查方法](docs/method.md) | [2026年12月21日的59条检索记录 · JSON](data/retrieval-2026-12-21.json) |
