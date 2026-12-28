@@ -310,5 +310,19 @@
     "additional_urls": [
       "https://www.chinanews.com.cn/gn/2026/12-28/10755837.shtml"
     ]
+  },
+  {
+    "id": "cn-20261228-ai-law-plenary-explanation",
+    "date": "2026-12-28",
+    "jurisdiction": "CN",
+    "title": "中华人民共和国人工智能法（草案）",
+    "event_type": "首次审议全体会议听取说明",
+    "status": "十四届全国人大常委会第二十六次会议第一次全体会议",
+    "url": "https://www.xinhuanet.com/20261228/7333e6a302064cf68b6adf4687048721/c.html",
+    "note": "28日上午，司法部部长贺荣受国务院委托就人工智能法草案作说明。新华社晚间电稿单列该议案，央视《新闻联播》文字稿合述价格法与人工智能法两案。两稿可能共用会议材料。分组审议进度、草案及说明全文公开情况另核。",
+    "additional_urls": [
+      "https://tv.cctv.com/2026/12/28/VIDEsr1jIXmJpSzmAJDEAcx8261228.shtml",
+      "https://www.bjrd.gov.cn/xwzx/qgrd/202303/t20230314_2935590.html"
+    ]
   }
 ]
