@@ -182,6 +182,21 @@
     ]
   },
   {
+    "id": "cn-js-20261203-consultation",
+    "date": "2026-12-03",
+    "jurisdiction": "CN-JS",
+    "title": "《江苏省人工智能产业发展促进条例（草案）》",
+    "event_type": "地方草案公开征求意见",
+    "status": "征求意见，截止2027年1月4日",
+    "url": "https://www.jsrd.gov.cn/gzcy/fgzqyj/zzjx/202612/t20261203_1376731.shtml",
+    "note": "对应CN-N18。省人大常委会会议议程第2项列草案修改稿。征求意见文本第46条涉及行政审批流程，第47条提出探索沙盒监管。第66条的施行日期只列出年份。省工信厅12月17日公告与省人大征求意见页所列截止日一致。",
+    "additional_urls": [
+      "https://www.jsrd.gov.cn/hyzl/cwhhy/d_23297/ztlj/202611/t20261130_1375683.shtml",
+      "https://www.jsrd.gov.cn/gzcy/fgzqyj/zzjx/",
+      "https://gxt.jiangsu.gov.cn/art/2026/12/17/art_6300_11875920.html"
+    ]
+  },
+  {
     "id": "cn-20261208-nda-feedback",
     "date": "2026-12-08",
     "jurisdiction": "CN",
