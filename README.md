@@ -19,6 +19,8 @@ Alexander C. H. Lou · 中文研究笔记与开放检索目录 · [English map](
 
 [苏州的政务帮办与公共决策](docs/developments.md#苏州的政务帮办与公共决策)对照送审稿、公开反馈、报批说明和公布本，区分平台服务、替代方案与算法公示。
 
+12月29日补录[三篇既有论文](docs/scholarship.md)，讨论综合立法的必要性、智能体的技术权限和行政机关的决定权。
+
 ## 从研究问题进入
 
 | 想查什么 | 研究笔记 | 可下载的数据 |
@@ -26,7 +28,7 @@ Alexander C. H. Lou · 中文研究笔记与开放检索目录 · [English map](
 | 法律、行政法规、地方立法与部门规章如何衔接？ | [法源与权限](docs/legal-hierarchy.md) | [51条规范及相关资料 · CSV](data/instruments.csv) |
 | 立法计划、建议议程和实际审议各能证明什么？ | [程序进展与地方动态](docs/developments.md) | [28项事件 · JSON](data/events.json) |
 | 电子监控记录能否直接用来罚款？ | [公权力与自动化决定](docs/public-authority.md) | [6个假设场景 · JSON](data/scenarios.json) |
-| 哪些主张来自学术建议稿或评论？ | [学术谱系和反证](docs/scholarship.md) | [13条学术材料与线索 · JSON](data/scholarship.json) |
+| 哪些主张来自学术建议稿或评论？ | [学术谱系和反证](docs/scholarship.md) | [16条学术材料与线索 · JSON](data/scholarship.json) |
 | 当时查到了全文、目录还是转载？ | [检索口径与复查方法](docs/method.md) | [2026年12月21日的59条检索记录 · JSON](data/retrieval-2026-12-21.json) |
 
 各表按不同单位建档，存在交叉。51条资料包括内地、香港、澳门与欧盟的规范、草案、判例和指引。建议稿版本线索包括仅见发布纪实的项目。各表数量不能相加作为法律总数。
