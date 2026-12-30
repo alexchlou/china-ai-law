@@ -352,5 +352,19 @@
     "additional_urls": [
       "https://wap.miit.gov.cn/jgsj/kjs/wjfb/index.html"
     ]
+  },
+  {
+    "id": "hk-20261230-agent-controls",
+    "date": "2026-12-30",
+    "jurisdiction": "HK",
+    "title": "Practice Guide for Addressing A.I.-driven Cyber Risks",
+    "event_type": "香港金融业实务指引发布",
+    "status": "专责小组良好实践建议，文件本身不增设监管要求",
+    "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf",
+    "note": "第48–49页建议在紧急停用后追踪已完成和仍待执行的操作。第88页提示跨智能体委派记录可能不完整。",
+    "additional_urls": [
+      "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261230-3/",
+      "https://www.info.gov.hk/gia/general/202612/30.htm"
+    ]
   }
 ]

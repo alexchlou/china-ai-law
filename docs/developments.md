@@ -137,3 +137,13 @@
 [第2.2.1节第（a）项，第6页](https://www.cac.gov.cn/rootimages/uploadimg/1791137114683961/1791137114683961.pdf#page=11)将过度授权与越权调用工具联系起来。[附件2《智能体风险管理框架》第42页](https://www.cac.gov.cn/rootimages/uploadimg/1791137114683961/1791137114683961.pdf#page=47)建议按当前任务授予最小权限，任务终止或智能体停用时立即撤销相应凭证。对需要人工审批的操作，审批日志应可校验且能防篡改。审批系统异常、用户无响应或缺少相应审批规则时，默认拒绝执行。
 
 **研究用途。** 以行政审批为例，日志能帮助查明谁在何时确认了系统操作。若系统拒绝执行一次调用，还需查明申请是否因此被驳回、哪个机关作出了决定、申请人如何提出异议。技术框架本身不授予行政职权，也不能单独证明当事人享有法定人工复核权。
+
+## 停用智能体后的在途操作
+
+2026年12月30日，香港金融管理局牵头的专责小组[发布两份刊物](https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261230-3/)。其中，[实务指引第7页](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf#page=7)说明，文件本身不增加监管预期或网络安全要求，也不能证明机构已经合规。
+
+- [第42–43页](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf#page=42)建议记录任务发起人、授权范围、期限和能否继续委派。服务账户可调用的功能可能超出具体任务的授权。
+- [第48–49页](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf#page=48)建议核对谁有权干预、哪些操作尚在排队、哪些已完成，以及干预后还有哪些不可逆后果。[第18页RC-A2](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf#page=18)建议在事故后分阶段恢复身份、委派权限和工具访问。
+- [第88页D-18](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf#page=88)指出，平台可能无法提供完整的跨智能体委派记录。缺少日志时，不能仅凭没有告警认定干预成功。
+
+[内地《人工智能安全治理框架3.0》附件2第42页](https://www.cac.gov.cn/rootimages/uploadimg/1791137114683961/1791137114683961.pdf#page=47)已涉及最小权限、凭证撤销和关键操作的人工审批。两份材料可以共同检验一个问题：上游权限撤销后，下游是否仍会执行先前接收的指令？如果下游在每次执行前重新校验权限，撤权就可能同步阻断在途操作。这个判断需要执行记录支持。用于行政场景时，还须分别核查机关的法定职权及已经发生的法律后果如何纠正。
