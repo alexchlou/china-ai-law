@@ -339,5 +339,18 @@
       "https://tv.cctv.com/2026/12/28/VIDEsr1jIXmJpSzmAJDEAcx8261228.shtml",
       "https://www.bjrd.gov.cn/xwzx/qgrd/202303/t20230314_2935590.html"
     ]
+  },
+  {
+    "id": "cn-20261229-miit-agent-terminal-plan",
+    "date": "2026-12-29",
+    "jurisdiction": "CN",
+    "title": "2026年第六批行业标准制修订和外文版项目计划",
+    "event_type": "行业标准项目计划公开",
+    "status": "制定计划，未据此认定标准已发布或施行",
+    "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/c6823910ab9845e6bc5a322ba12cc605.pdf",
+    "note": "第79页第504、505项分列终端服务质量和个人信息保护，周期均为12个月。与全国人工智能法审议进度分开记录。",
+    "additional_urls": [
+      "https://wap.miit.gov.cn/jgsj/kjs/wjfb/index.html"
+    ]
   }
 ]
