@@ -380,5 +380,19 @@
       "https://www.xinhuanet.com/20261231/9933894e3e3247ca8b02de68a9bb84fc/c.html",
       "https://www.nfra.gov.cn/cbircweb/download/downloadPdf?docId=879932&itemId=927&zcfg=0"
     ]
+  },
+  {
+    "id": "cn-gz-20270101-effective",
+    "date": "2027-01-01",
+    "jurisdiction": "CN-GD-GZ",
+    "title": "《广州市人工智能发展促进条例》",
+    "event_type": "地方性法规施行",
+    "status": "已施行",
+    "url": "https://www.rd.gz.cn/zyfb/cwhgg/content/post_271551.html",
+    "note": "第22条确定施行日。第10条规定示范应用与采购条件，第18条允许在限定条件下给予执法观察期。第20条转引有关责任规范，第21条提供举报渠道。仅适用于广州市行政区域。",
+    "additional_urls": [
+      "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11167771.html",
+      "https://fgw.gz.gov.cn/gkmlpt/content/11/11171/post_11171791.html"
+    ]
   }
 ]
