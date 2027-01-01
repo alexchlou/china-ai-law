@@ -366,5 +366,19 @@
       "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2026/12/20261230-3/",
       "https://www.info.gov.hk/gia/general/202612/30.htm"
     ]
+  },
+  {
+    "id": "cn-20261231-bank-supervision-ai-law",
+    "date": "2026-12-31",
+    "jurisdiction": "CN",
+    "title": "《中华人民共和国银行业监督管理法》（2026年修订）",
+    "event_type": "修订通过、公布",
+    "status": "已公布；2027-04-01施行",
+    "url": "https://www.news.cn/politics/20261231/5453bebc052c4aeba75e16192e416256/c.html",
+    "note": "2026年12月31日修订通过并公布，主席令第93号；2027年4月1日起施行。第9条要求监管机关运用科技并遵守网络安全、数据安全及个人信息保护法律法规。第49条第1款第4项明确现场检查银行业务数据管理系统可涉及人工智能；第2款规定审批、人员及证件要求和拒绝检查条件。第9条不单独创设具体处罚权。",
+    "related_urls": [
+      "https://www.xinhuanet.com/20261231/9933894e3e3247ca8b02de68a9bb84fc/c.html",
+      "https://www.nfra.gov.cn/cbircweb/download/downloadPdf?docId=879932&itemId=927&zcfg=0"
+    ]
   }
 ]
