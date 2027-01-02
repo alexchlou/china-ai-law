@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: dataset
+message: Cite the file, entry ID and commit. Consult the original legal source for the text.
+title: 中国人工智能立法与公权力研究
+authors:
+- family-names: Lou
+  given-names: Alexander C. H.
+repository-code: https://github.com/alexchlou/china-ai-law
+keywords:
+- ai-governance
+- public-law
+- chinese-law
