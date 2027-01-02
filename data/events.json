@@ -394,5 +394,25 @@
       "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11167771.html",
       "https://fgw.gz.gov.cn/gkmlpt/content/11/11171/post_11171791.html"
     ]
+  },
+  {
+    "id": "cn-20261230-wearable-network-access",
+    "date": "2026-12-30",
+    "jurisdiction": "CN",
+    "title": "工信厅信管〔2026〕50号：智能穿戴设备进网管理",
+    "event_type": "通知公布",
+    "status": "公布；存量整改过渡",
+    "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2026/art_a77f220e341049938ab718052a2a2cb7.html",
+    "note": "12月21日成文，12月30日14:20公开；2027年1月2日补记实际公布事件。范围及风险评估以通知正文为准；2027年12月31日为未依法获证产品停止继续生产销售的日期，不是一般施行日。"
+  },
+  {
+    "id": "cn-20270101-gb47955-effective",
+    "date": "2027-01-01",
+    "jurisdiction": "CN",
+    "title": "GB 47955-2026 组合驾驶辅助系统安全要求",
+    "event_type": "强制性国家标准实施",
+    "status": "现行；完整标准正文未取得",
+    "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=aXiuG5lN6q4%3D&mode=p",
+    "note": "2026年6月27日发布；2027年1月1日实施。官方目录及部门发布、实施公告互证；仅确认实施事件及官方解读主题，不据摘要编造条款。"
   }
 ]
